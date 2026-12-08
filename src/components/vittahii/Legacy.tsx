@@ -12,7 +12,7 @@ export function Legacy() {
         <blockquote>“Experience measured not only in years,<br />but in care.”</blockquote>
       </div>
       <figure className="legacy-photo-main">
-        <ReferenceImage asset={images.archive} alt="Archival family photograph outside the dairy in Maharashtra" />
+        <ReferenceImage asset={images.archive} alt="Archival photograph of a family dairy with cattle being milked in Maharashtra" />
       </figure>
       <figure className="legacy-photo-detail">
         <ReferenceImage asset={images.archiveDetail} alt="Milk being collected at a traditional village dairy" />

@@ -2,7 +2,7 @@ import type { ImageAsset } from "./ReferenceImage";
 
 export const images = {
   logo: { src: "/images/optimized/Vittahii%20Logo%201.webp", width: 6468, height: 3650 },
-  archive: { src: "/images/optimized/Family%20archive.webp", width: 1904, height: 2576 },
+  archive: { src: "/images/legacy/dairy-herd.webp", width: 1448, height: 1086 },
   archiveDetail: { src: "/images/optimized/Historical%20dairy.webp", width: 712, height: 992 },
   ghee: { src: "/images/products/ghee-jars-stone.png", width: 1536, height: 1024 },
   quality: { src: "/images/optimized/32e9960f-cba2-4762-94d5-6198d82f4222.webp", width: 1536, height: 1024 },

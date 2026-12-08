@@ -4,11 +4,11 @@ import { images } from "./assets";
 import { SectionLabel } from "./shared";
 
 const standards = [
-  ["FSSAI", "Licence details to be updated"],
-  ["ISO 9001:2015", "Where applicable"],
-  ["ISO 22000:2018", "Where applicable"],
-  ["HACCP", "Where applicable"],
-  ["GMP", "Where applicable"],
+  ["FSSAI", "30260927127356187"],
+  ["ISO 9001:2015", "IN/85728302/7984"],
+  ["ISO 22000:2018", "FSMS-100438"],
+  ["GHP", "100436"],
+  ["GMP", "100437"],
 ];
 
 export function Quality() {

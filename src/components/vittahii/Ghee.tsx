@@ -11,7 +11,7 @@ export function Ghee() {
         <h2>Made with care.<br />Remembered for<br />its character.</h2>
         <p>Crafted from carefully selected unsalted butter, Vittahii Pure Ghee is made to deliver rich aroma, authentic taste and a smooth, consistent texture.</p>
         <ul className="ghee-types"><li>Cow Ghee</li><li>Buffalo Ghee</li></ul>
-        <ul className="size-list" aria-label="Available sizes"><li>200 mL</li><li>500 mL</li><li>1 L</li><li>5 kg</li><li>10 kg</li></ul>
+        <ul className="size-list" aria-label="Available sizes"><li>200 mL</li><li>500 mL</li><li>1 Litre</li><li>5 L</li><li>10 L</li></ul>
         <ArrowLink href="#contact">Enquire about our ghee</ArrowLink>
       </div>
     </section>
