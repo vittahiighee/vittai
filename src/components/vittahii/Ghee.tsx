@@ -5,7 +5,7 @@ import { ArrowLink, SectionLabel } from "./shared";
 export function Ghee() {
   return (
     <section className="ghee-section" id="ghee">
-      <figure className="ghee-visual"><ReferenceImage asset={images.ghee} alt="Three branded Vittahii Pure Ghee jars on stone plinths. For the modern Indian table." /></figure>
+      <figure className="ghee-visual"><ReferenceImage asset={images.ghee} alt="Two Vittahii Pure Buffalo Ghee jars with a serving bowl, arranged on a stone slab." /></figure>
       <div className="ghee-copy">
         <SectionLabel>Our ghee</SectionLabel>
         <h2>Made with care.<br />Remembered for<br />its character.</h2>
